@@ -2,7 +2,7 @@
 
 ### Tutorials
 
-For general [Linux](#Linux) tutorials, see the [Linux](#Linux) page.
+For general [[Linux]] tutorials, see the [[Linux]] page.
 
 For bash specific tutorials, I like the [three part tutorial from IBM]( http://www.ibm.com/developerworks/linux/library/l-bash/index.html), particularly the [second part]( http://www.ibm.com/developerworks/linux/library/l-bash2/index.html) which has some good conditional statements.
 
