@@ -1,1 +1,3 @@
-Welcome to the memory_externalization wiki!
+[[Computing portal]]  
+[[Projects portal]]  
+[[Notebook]]  
