@@ -1,7 +1,7 @@
 ## Links
-[[Emacs To Do]]
-[[.emacs]]
-[[ESS]]
+[[Emacs To Do]]  
+[[.emacs]]  
+[[ESS]]  
 
 ## Customization
 I current perform most of my customization in my a series of files called by my [[.emacs]] file. 
