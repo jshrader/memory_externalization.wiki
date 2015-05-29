@@ -1,6 +1,3 @@
-Welcome to the memory_externalization wiki!
-
-# Computer Portal  
 ## Programming  
 [[bash]]  
 [[LaTeX]]  
